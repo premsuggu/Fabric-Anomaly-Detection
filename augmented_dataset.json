@@ -1,0 +1,3130 @@
+{
+  "dataset": {
+    "good": [
+      {
+        "filename": "good_000_original.jpg",
+        "path": "augmented_dataset\\good\\good_000_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_000_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_000_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_000_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_000_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_000_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_000_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_000_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_000_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_000_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_000_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_000_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_000_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_001_original.jpg",
+        "path": "augmented_dataset\\good\\good_001_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_001_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_001_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_001_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_001_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_001_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_001_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_001_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_001_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_001_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_001_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_001_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_001_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_002_original.jpg",
+        "path": "augmented_dataset\\good\\good_002_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_002_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_002_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_002_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_002_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_002_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_002_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_002_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_002_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_002_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_002_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_002_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_002_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_003_original.jpg",
+        "path": "augmented_dataset\\good\\good_003_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_003_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_003_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_003_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_003_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_003_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_003_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_003_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_003_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_003_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_003_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_003_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_003_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_004_original.jpg",
+        "path": "augmented_dataset\\good\\good_004_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_004_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_004_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_004_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_004_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_004_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_004_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_004_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_004_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_004_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_004_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_004_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_004_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_005_original.jpg",
+        "path": "augmented_dataset\\good\\good_005_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_005_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_005_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_005_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_005_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_005_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_005_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_005_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_005_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_005_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_005_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_005_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_005_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_006_original.jpg",
+        "path": "augmented_dataset\\good\\good_006_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_006_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_006_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_006_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_006_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_006_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_006_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_006_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_006_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_006_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_006_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_006_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_006_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_007_original.jpg",
+        "path": "augmented_dataset\\good\\good_007_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_007_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_007_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_007_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_007_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_007_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_007_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_007_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_007_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_007_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_007_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_007_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_007_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_008_original.jpg",
+        "path": "augmented_dataset\\good\\good_008_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_008_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_008_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_008_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_008_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_008_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_008_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_008_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_008_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_008_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_008_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_008_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_008_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_009_original.jpg",
+        "path": "augmented_dataset\\good\\good_009_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_009_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_009_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_009_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_009_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_009_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_009_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_009_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_009_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_009_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_009_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_009_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_009_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_010_original.jpg",
+        "path": "augmented_dataset\\good\\good_010_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_010_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_010_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_010_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_010_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_010_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_010_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_010_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_010_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_010_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_010_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_010_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_010_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_011_original.jpg",
+        "path": "augmented_dataset\\good\\good_011_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_011_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_011_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_011_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_011_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_011_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_011_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_011_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_011_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_011_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_011_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_011_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_011_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_012_original.jpg",
+        "path": "augmented_dataset\\good\\good_012_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_012_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_012_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_012_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_012_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_012_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_012_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_012_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_012_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_012_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_012_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_012_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_012_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_013_original.jpg",
+        "path": "augmented_dataset\\good\\good_013_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_013_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_013_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_013_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_013_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_013_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_013_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_013_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_013_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_013_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_013_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_013_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_013_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_014_original.jpg",
+        "path": "augmented_dataset\\good\\good_014_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_014_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_014_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_014_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_014_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_014_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_014_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_014_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_014_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_014_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_014_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_014_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_014_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_015_original.jpg",
+        "path": "augmented_dataset\\good\\good_015_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_015_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_015_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_015_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_015_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_015_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_015_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_015_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_015_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_015_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_015_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_015_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_015_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_016_original.jpg",
+        "path": "augmented_dataset\\good\\good_016_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_016_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_016_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_016_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_016_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_016_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_016_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_016_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_016_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_016_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_016_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_016_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_016_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_017_original.jpg",
+        "path": "augmented_dataset\\good\\good_017_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_017_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_017_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_017_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_017_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_017_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_017_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_017_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_017_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_017_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_017_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_017_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_017_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_018_original.jpg",
+        "path": "augmented_dataset\\good\\good_018_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_018_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_018_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_018_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_018_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_018_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_018_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_018_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_018_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_018_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_018_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_018_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_018_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_019_original.jpg",
+        "path": "augmented_dataset\\good\\good_019_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_019_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_019_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_019_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_019_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_019_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_019_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_019_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_019_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_019_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_019_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_019_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_019_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_020_original.jpg",
+        "path": "augmented_dataset\\good\\good_020_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_020_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_020_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_020_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_020_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_020_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_020_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_020_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_020_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_020_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_020_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_020_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_020_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_021_original.jpg",
+        "path": "augmented_dataset\\good\\good_021_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_021_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_021_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_021_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_021_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_021_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_021_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_021_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_021_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_021_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_021_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_021_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_021_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_022_original.jpg",
+        "path": "augmented_dataset\\good\\good_022_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_022_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_022_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_022_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_022_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_022_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_022_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_022_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_022_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_022_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_022_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_022_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_022_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_023_original.jpg",
+        "path": "augmented_dataset\\good\\good_023_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_023_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_023_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_023_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_023_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_023_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_023_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_023_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_023_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_023_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_023_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_023_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_023_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_024_original.jpg",
+        "path": "augmented_dataset\\good\\good_024_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_024_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_024_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_024_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_024_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_024_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_024_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_024_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_024_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_024_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_024_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_024_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_024_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_025_original.jpg",
+        "path": "augmented_dataset\\good\\good_025_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_025_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_025_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_025_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_025_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_025_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_025_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_025_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_025_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_025_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_025_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_025_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_025_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_026_original.jpg",
+        "path": "augmented_dataset\\good\\good_026_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_026_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_026_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_026_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_026_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_026_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_026_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_026_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_026_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_026_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_026_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_026_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_026_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_027_original.jpg",
+        "path": "augmented_dataset\\good\\good_027_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_027_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_027_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_027_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_027_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_027_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_027_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_027_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_027_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_027_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_027_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_027_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_027_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_028_original.jpg",
+        "path": "augmented_dataset\\good\\good_028_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_028_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_028_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_028_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_028_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_028_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_028_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_028_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_028_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_028_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_028_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_028_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_028_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_029_original.jpg",
+        "path": "augmented_dataset\\good\\good_029_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_029_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_029_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_029_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_029_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_029_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_029_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_029_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_029_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_029_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_029_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_029_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_029_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_030_original.jpg",
+        "path": "augmented_dataset\\good\\good_030_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_030_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_030_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_030_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_030_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_030_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_030_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_030_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_030_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_030_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_030_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_030_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_030_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_031_original.jpg",
+        "path": "augmented_dataset\\good\\good_031_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_031_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_031_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_031_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_031_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_031_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_031_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_031_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_031_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_031_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_031_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_031_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_031_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_032_original.jpg",
+        "path": "augmented_dataset\\good\\good_032_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_032_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_032_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_032_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_032_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_032_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_032_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_032_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_032_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_032_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_032_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_032_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_032_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_033_original.jpg",
+        "path": "augmented_dataset\\good\\good_033_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_033_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_033_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_033_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_033_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_033_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_033_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_033_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_033_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_033_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_033_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_033_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_033_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_034_original.jpg",
+        "path": "augmented_dataset\\good\\good_034_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_034_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_034_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_034_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_034_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_034_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_034_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_034_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_034_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_034_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_034_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_034_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_034_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_035_original.jpg",
+        "path": "augmented_dataset\\good\\good_035_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_035_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_035_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_035_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_035_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_035_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_035_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_035_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_035_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_035_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_035_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_035_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_035_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_036_original.jpg",
+        "path": "augmented_dataset\\good\\good_036_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_036_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_036_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_036_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_036_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_036_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_036_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_036_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_036_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_036_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_036_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_036_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_036_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_037_original.jpg",
+        "path": "augmented_dataset\\good\\good_037_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_037_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_037_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_037_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_037_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_037_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_037_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_037_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_037_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_037_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_037_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_037_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_037_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_038_original.jpg",
+        "path": "augmented_dataset\\good\\good_038_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_038_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_038_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_038_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_038_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_038_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_038_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_038_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_038_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_038_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_038_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_038_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_038_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_039_original.jpg",
+        "path": "augmented_dataset\\good\\good_039_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_039_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_039_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_039_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_039_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_039_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_039_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_039_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_039_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_039_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_039_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_039_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_039_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_040_original.jpg",
+        "path": "augmented_dataset\\good\\good_040_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_040_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_040_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_040_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_040_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_040_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_040_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_040_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_040_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_040_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_040_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_040_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_040_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_041_original.jpg",
+        "path": "augmented_dataset\\good\\good_041_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_041_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_041_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_041_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_041_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_041_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_041_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_041_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_041_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_041_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_041_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_041_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_041_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_042_original.jpg",
+        "path": "augmented_dataset\\good\\good_042_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_042_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_042_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_042_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_042_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_042_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_042_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_042_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_042_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_042_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_042_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_042_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_042_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_043_original.jpg",
+        "path": "augmented_dataset\\good\\good_043_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_043_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_043_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_043_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_043_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_043_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_043_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_043_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_043_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_043_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_043_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_043_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_043_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_044_original.jpg",
+        "path": "augmented_dataset\\good\\good_044_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_044_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_044_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_044_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_044_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_044_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_044_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_044_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_044_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_044_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_044_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_044_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_044_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_045_original.jpg",
+        "path": "augmented_dataset\\good\\good_045_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_045_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_045_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_045_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_045_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_045_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_045_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_045_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_045_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_045_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_045_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_045_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_045_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_046_original.jpg",
+        "path": "augmented_dataset\\good\\good_046_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_046_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_046_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_046_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_046_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_046_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_046_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_046_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_046_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_046_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_046_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_046_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_046_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_047_original.jpg",
+        "path": "augmented_dataset\\good\\good_047_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_047_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_047_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_047_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_047_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_047_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_047_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_047_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_047_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_047_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_047_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_047_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_047_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_048_original.jpg",
+        "path": "augmented_dataset\\good\\good_048_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_048_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_048_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_048_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_048_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_048_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_048_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_048_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_048_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_048_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_048_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_048_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_048_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "good_049_original.jpg",
+        "path": "augmented_dataset\\good\\good_049_original.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "good_049_hflip.jpg",
+        "path": "augmented_dataset\\good\\good_049_hflip.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "good_049_rotation_10.jpg",
+        "path": "augmented_dataset\\good\\good_049_rotation_10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "good_049_rotation_neg10.jpg",
+        "path": "augmented_dataset\\good\\good_049_rotation_neg10.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "good_049_brightness_up.jpg",
+        "path": "augmented_dataset\\good\\good_049_brightness_up.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "good_049_brightness_down.jpg",
+        "path": "augmented_dataset\\good\\good_049_brightness_down.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "good_049_contrast.jpg",
+        "path": "augmented_dataset\\good\\good_049_contrast.jpg",
+        "label": "good",
+        "original_file": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "augmentation": "contrast"
+      }
+    ],
+    "defect": [
+      {
+        "filename": "defect_000_hole_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_000_hole_original.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "20.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_000_hole_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_000_hole_hflip.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "20.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_000_hole_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_000_hole_rotation_10.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "20.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_000_hole_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_000_hole_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "20.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_000_hole_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_000_hole_brightness_up.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "20.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_000_hole_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_000_hole_brightness_down.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "20.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_000_hole_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_000_hole_contrast.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "20.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_001_hole_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_001_hole_original.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "54.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_001_hole_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_001_hole_hflip.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "54.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_001_hole_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_001_hole_rotation_10.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "54.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_001_hole_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_001_hole_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "54.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_001_hole_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_001_hole_brightness_up.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "54.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_001_hole_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_001_hole_brightness_down.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "54.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_001_hole_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_001_hole_contrast.jpg",
+        "label": "defect",
+        "type": "hole",
+        "original_file": "54.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_002_lycra_cut_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_002_lycra_cut_original.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "283.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_002_lycra_cut_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_002_lycra_cut_hflip.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "283.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_002_lycra_cut_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_002_lycra_cut_rotation_10.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "283.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_002_lycra_cut_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_002_lycra_cut_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "283.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_002_lycra_cut_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_002_lycra_cut_brightness_up.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "283.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_002_lycra_cut_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_002_lycra_cut_brightness_down.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "283.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_002_lycra_cut_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_002_lycra_cut_contrast.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "283.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_003_lycra_cut_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_003_lycra_cut_original.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "86.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_003_lycra_cut_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_003_lycra_cut_hflip.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "86.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_003_lycra_cut_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_003_lycra_cut_rotation_10.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "86.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_003_lycra_cut_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_003_lycra_cut_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "86.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_003_lycra_cut_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_003_lycra_cut_brightness_up.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "86.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_003_lycra_cut_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_003_lycra_cut_brightness_down.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "86.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_003_lycra_cut_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_003_lycra_cut_contrast.jpg",
+        "label": "defect",
+        "type": "lycra_cut",
+        "original_file": "86.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_004_needln_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_004_needln_original.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "132.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_004_needln_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_004_needln_hflip.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "132.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_004_needln_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_004_needln_rotation_10.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "132.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_004_needln_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_004_needln_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "132.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_004_needln_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_004_needln_brightness_up.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "132.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_004_needln_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_004_needln_brightness_down.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "132.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_004_needln_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_004_needln_contrast.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "132.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_005_needln_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_005_needln_original.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "291.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_005_needln_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_005_needln_hflip.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "291.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_005_needln_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_005_needln_rotation_10.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "291.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_005_needln_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_005_needln_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "291.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_005_needln_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_005_needln_brightness_up.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "291.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_005_needln_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_005_needln_brightness_down.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "291.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_005_needln_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_005_needln_contrast.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "291.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_006_needln_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_006_needln_original.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "5.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_006_needln_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_006_needln_hflip.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "5.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_006_needln_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_006_needln_rotation_10.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "5.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_006_needln_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_006_needln_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "5.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_006_needln_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_006_needln_brightness_up.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "5.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_006_needln_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_006_needln_brightness_down.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "5.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_006_needln_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_006_needln_contrast.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "5.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_007_needln_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_007_needln_original.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "77.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_007_needln_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_007_needln_hflip.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "77.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_007_needln_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_007_needln_rotation_10.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "77.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_007_needln_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_007_needln_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "77.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_007_needln_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_007_needln_brightness_up.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "77.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_007_needln_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_007_needln_brightness_down.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "77.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_007_needln_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_007_needln_contrast.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "77.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_008_needln_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_008_needln_original.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_008_needln_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_008_needln_hflip.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_008_needln_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_008_needln_rotation_10.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_008_needln_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_008_needln_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_008_needln_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_008_needln_brightness_up.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_008_needln_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_008_needln_brightness_down.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_008_needln_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_008_needln_contrast.jpg",
+        "label": "defect",
+        "type": "needln",
+        "original_file": "CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_009_twoply_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_009_twoply_original.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "1.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_009_twoply_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_009_twoply_hflip.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "1.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_009_twoply_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_009_twoply_rotation_10.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "1.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_009_twoply_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_009_twoply_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "1.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_009_twoply_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_009_twoply_brightness_up.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "1.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_009_twoply_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_009_twoply_brightness_down.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "1.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_009_twoply_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_009_twoply_contrast.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "1.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_010_twoply_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_010_twoply_original.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "23.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_010_twoply_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_010_twoply_hflip.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "23.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_010_twoply_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_010_twoply_rotation_10.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "23.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_010_twoply_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_010_twoply_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "23.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_010_twoply_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_010_twoply_brightness_up.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "23.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_010_twoply_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_010_twoply_brightness_down.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "23.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_010_twoply_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_010_twoply_contrast.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "23.jpg",
+        "augmentation": "contrast"
+      },
+      {
+        "filename": "defect_011_twoply_original.jpg",
+        "path": "augmented_dataset\\defect\\defect_011_twoply_original.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "39.jpg",
+        "augmentation": "original"
+      },
+      {
+        "filename": "defect_011_twoply_hflip.jpg",
+        "path": "augmented_dataset\\defect\\defect_011_twoply_hflip.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "39.jpg",
+        "augmentation": "hflip"
+      },
+      {
+        "filename": "defect_011_twoply_rotation_10.jpg",
+        "path": "augmented_dataset\\defect\\defect_011_twoply_rotation_10.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "39.jpg",
+        "augmentation": "rotation_10"
+      },
+      {
+        "filename": "defect_011_twoply_rotation_neg10.jpg",
+        "path": "augmented_dataset\\defect\\defect_011_twoply_rotation_neg10.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "39.jpg",
+        "augmentation": "rotation_neg10"
+      },
+      {
+        "filename": "defect_011_twoply_brightness_up.jpg",
+        "path": "augmented_dataset\\defect\\defect_011_twoply_brightness_up.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "39.jpg",
+        "augmentation": "brightness_up"
+      },
+      {
+        "filename": "defect_011_twoply_brightness_down.jpg",
+        "path": "augmented_dataset\\defect\\defect_011_twoply_brightness_down.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "39.jpg",
+        "augmentation": "brightness_down"
+      },
+      {
+        "filename": "defect_011_twoply_contrast.jpg",
+        "path": "augmented_dataset\\defect\\defect_011_twoply_contrast.jpg",
+        "label": "defect",
+        "type": "twoply",
+        "original_file": "39.jpg",
+        "augmentation": "contrast"
+      }
+    ]
+  }
+}

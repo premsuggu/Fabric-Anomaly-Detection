@@ -1,0 +1,669 @@
+{
+  "dataset": {
+    "good": [
+      {
+        "filename": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "label": "good"
+      }
+    ],
+    "defect": [
+      {
+        "filename": "20.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\hole\\20.jpg",
+        "label": "defect",
+        "type": "hole"
+      },
+      {
+        "filename": "54.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\hole\\54.jpg",
+        "label": "defect",
+        "type": "hole"
+      },
+      {
+        "filename": "283.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\lycra_cut\\283.jpg",
+        "label": "defect",
+        "type": "lycra_cut"
+      },
+      {
+        "filename": "86.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\lycra_cut\\86.jpg",
+        "label": "defect",
+        "type": "lycra_cut"
+      },
+      {
+        "filename": "132.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\needln\\132.jpg",
+        "label": "defect",
+        "type": "needln"
+      },
+      {
+        "filename": "291.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\needln\\291.jpg",
+        "label": "defect",
+        "type": "needln"
+      },
+      {
+        "filename": "5.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\needln\\5.jpg",
+        "label": "defect",
+        "type": "needln"
+      },
+      {
+        "filename": "77.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\needln\\77.jpg",
+        "label": "defect",
+        "type": "needln"
+      },
+      {
+        "filename": "CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\needln\\CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "label": "defect",
+        "type": "needln"
+      },
+      {
+        "filename": "1.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\twoply\\1.jpg",
+        "label": "defect",
+        "type": "twoply"
+      },
+      {
+        "filename": "23.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\twoply\\23.jpg",
+        "label": "defect",
+        "type": "twoply"
+      },
+      {
+        "filename": "39.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\twoply\\39.jpg",
+        "label": "defect",
+        "type": "twoply"
+      }
+    ],
+    "stats": {
+      "total": 62,
+      "good_count": 50,
+      "defect_count": 12,
+      "defect_types": {
+        "hole": 2,
+        "lycra_cut": 2,
+        "needln": 5,
+        "twoply": 3
+      }
+    }
+  },
+  "splits": {
+    "train": [
+      {
+        "filename": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-806574_100_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_727_greencam1_2025-05-27_11_59_22-962036_150_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-099829_200_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_727_greencam1_2025-05-27_11_59_23-286534_250_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_26-939886_500_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-097592_550_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-236076_600_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-373616_650_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-532106_700_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-669456_750_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-827570_800_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_27-964249_850_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-122555_900_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_728_greencam1_2025-05-27_11_59_28-259484_0_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-407294_50_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-702439_150_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-850103_200_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_28-996201_250_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-142847_300_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-290206_350_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-447265_400_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-595007_450_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-732163_500_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_29-879187_550_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-027538_600_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-174663_650_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-322488_700_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-469619_750_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-627190_800_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-774965_850_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_30-911924_900_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-068705_950_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_729_greencam1_2025-05-27_11_59_31-206305_0_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-499796_100_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-667909_150_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-796340_200_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_31-944865_250_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-101441_300_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-247274_350_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-384443_400_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "20.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\hole\\20.jpg",
+        "label": "defect",
+        "type": "hole"
+      },
+      {
+        "filename": "54.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\hole\\54.jpg",
+        "label": "defect",
+        "type": "hole"
+      },
+      {
+        "filename": "283.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\lycra_cut\\283.jpg",
+        "label": "defect",
+        "type": "lycra_cut"
+      },
+      {
+        "filename": "86.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\lycra_cut\\86.jpg",
+        "label": "defect",
+        "type": "lycra_cut"
+      },
+      {
+        "filename": "132.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\needln\\132.jpg",
+        "label": "defect",
+        "type": "needln"
+      },
+      {
+        "filename": "291.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\needln\\291.jpg",
+        "label": "defect",
+        "type": "needln"
+      }
+    ],
+    "val": [
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-530801_450_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-677686_500_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-824875_550_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_32-982624_600_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-129911_650_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-277714_700_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-426354_750_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-574133_800_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-726528_850_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\non_defect\\1_CAI_101_120_730_greencam1_2025-05-27_11_59_33-873632_900_image.jpg.jpg",
+        "label": "good"
+      },
+      {
+        "filename": "5.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\needln\\5.jpg",
+        "label": "defect",
+        "type": "needln"
+      },
+      {
+        "filename": "77.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\needln\\77.jpg",
+        "label": "defect",
+        "type": "needln"
+      },
+      {
+        "filename": "CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\needln\\CAI_101_229_21_greencam1_2025-01-07_15_52_14-157703_50_image.jpg",
+        "label": "defect",
+        "type": "needln"
+      },
+      {
+        "filename": "1.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\twoply\\1.jpg",
+        "label": "defect",
+        "type": "twoply"
+      },
+      {
+        "filename": "23.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\twoply\\23.jpg",
+        "label": "defect",
+        "type": "twoply"
+      },
+      {
+        "filename": "39.jpg",
+        "path": "C:/Users/suggu/Projects/image classification/dataset\\defect\\twoply\\39.jpg",
+        "label": "defect",
+        "type": "twoply"
+      }
+    ]
+  }
+}
